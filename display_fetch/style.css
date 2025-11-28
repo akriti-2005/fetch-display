@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.dark {
+    background: #222;
+    color: white;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.top-controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.top-controls input {
+    padding: 10px;
+    width: 250px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+}
+
+.top-controls button {
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.dark .card {
+    background: #333;
+    color: white;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+    grid-column: span 2;
+    text-align: center;
+}
